@@ -9,3 +9,4 @@ venv/
 .env
 figures/smoke/
 tables/smoke/
+full_run.log
