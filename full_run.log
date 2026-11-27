@@ -1,0 +1,69 @@
+Validated 25,600 original observations, 7 features, 3 targets
+Mode: full; outputs in /Users/Benjamin/Downloads/CHG4360C_release/cell-culture-rate-predictor/tables and /Users/Benjamin/Downloads/CHG4360C_release/cell-culture-rate-predictor/figures
+1/5 Hyperparameter search
+  Search 01/24 | NRMSE=0.3914
+  Search 02/24 | NRMSE=0.3877
+  Search 03/24 | NRMSE=0.3930
+  Search 04/24 | NRMSE=0.3915
+  Search 05/24 | NRMSE=0.3945
+  Search 06/24 | NRMSE=0.4263
+  Search 07/24 | NRMSE=0.4337
+  Search 08/24 | NRMSE=0.4076
+  Search 09/24 | NRMSE=0.3982
+  Search 10/24 | NRMSE=0.3901
+  Search 11/24 | NRMSE=0.3947
+  Search 12/24 | NRMSE=0.3884
+  Search 13/24 | NRMSE=0.3856
+  Search 14/24 | NRMSE=0.3878
+  Search 15/24 | NRMSE=0.4272
+  Search 16/24 | NRMSE=0.3891
+  Search 17/24 | NRMSE=0.4017
+  Search 18/24 | NRMSE=0.3878
+  Search 19/24 | NRMSE=0.3882
+  Search 20/24 | NRMSE=0.4171
+  Search 21/24 | NRMSE=0.3898
+  Search 22/24 | NRMSE=0.4307
+  Search 23/24 | NRMSE=0.3959
+  Search 24/24 | NRMSE=0.3913
+Selected hyperparameters: {'weight_decay': 0.0, 'learning_rate': 0.001, 'hidden_layers': [64, 64, 32], 'batch_size': 32, 'activation': 'sigmoid'}
+2/5 Final cross-validation
+  Optimal network: fold 1/4
+  Optimal network: fold 2/4
+  Optimal network: fold 3/4
+  Optimal network: fold 4/4
+3/5 One-factor sensitivity studies
+  Sensitivity hidden_layers: 1/5
+  Sensitivity hidden_layers: 2/5
+  Sensitivity hidden_layers: 3/5
+  Sensitivity hidden_layers: 4/5
+  Sensitivity hidden_layers: 5/5
+  Sensitivity activation: 1/4
+  Sensitivity activation: 2/4
+  Sensitivity activation: 3/4
+  Sensitivity activation: 4/4
+  Sensitivity learning_rate: 1/5
+  Sensitivity learning_rate: 2/5
+  Sensitivity learning_rate: 3/5
+  Sensitivity learning_rate: 4/5
+  Sensitivity learning_rate: 5/5
+  Sensitivity batch_size: 1/5
+  Sensitivity batch_size: 2/5
+  Sensitivity batch_size: 3/5
+  Sensitivity batch_size: 4/5
+  Sensitivity batch_size: 5/5
+  Sensitivity weight_decay: 1/5
+  Sensitivity weight_decay: 2/5
+  Sensitivity weight_decay: 3/5
+  Sensitivity weight_decay: 4/5
+  Sensitivity weight_decay: 5/5
+4/5 Nested polynomial regression benchmark
+  Polynomial model: fold 1/4
+  Polynomial model: fold 2/4
+  Polynomial model: fold 3/4
+  Polynomial model: fold 4/4
+5/5 Exporting tables and figures
+
+SUBMISSION READINESS CHECK
+--------------------------------------------------
+PASS: required outputs are present and structural checks passed.
+Completed. README updated with measured results.
